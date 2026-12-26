@@ -1,0 +1,9 @@
+{
+  "queue.name": "Portfolio Demo Queue",
+  "queue.topics": ["com/rohithaem/portfolio/jobs/*"],
+  "queue.type": "UNORDERED",
+  "queue.keepJobs": true,
+  "queue.retries": 2,
+  "queue.retrydelay": 5000,
+  "queue.maxparallel": 4
+}

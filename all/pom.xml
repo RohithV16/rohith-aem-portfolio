@@ -77,6 +77,12 @@
                             <type>zip</type>
                             <target>/apps/rohithaem-portfolio-packages/application/install</target>
                         </embedded>
+                        <embedded>
+                            <groupId>io.github.rohithv16</groupId>
+                            <artifactId>aem-job-manager.all</artifactId>
+                            <type>zip</type>
+                            <target>/apps/rohithaem-portfolio-packages/application/install</target>
+                        </embedded>
                     </embeddeds>
                 </configuration>
             </plugin>
@@ -194,6 +200,12 @@
             <groupId>com.rohithaem.portfolio</groupId>
             <artifactId>rohithaem-portfolio.ui.config</artifactId>
             <version>${project.version}</version>
+            <type>zip</type>
+        </dependency>
+        <dependency>
+            <groupId>io.github.rohithv16</groupId>
+            <artifactId>aem-job-manager.all</artifactId>
+            <version>1.1.1</version>
             <type>zip</type>
         </dependency>
 
