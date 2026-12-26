@@ -1,0 +1,7 @@
+{
+  "topicPrefixes": ["com/rohithaem/portfolio/jobs/"],
+  "topicMappings": ["com/rohithaem/portfolio/jobs/demo|Portfolio Demo Job"],
+  "readOnlyMode": false,
+  "allowRerun": false,
+  "allowOotbOperations": false
+}

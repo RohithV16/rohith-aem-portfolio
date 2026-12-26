@@ -90,6 +90,13 @@ Import-Package: javax.annotation;version=0.0.0,*
             <groupId>com.adobe.aem</groupId>
             <artifactId>aem-sdk-api</artifactId>
         </dependency>
+        <!-- AEM Job Manager public API (PhaseLog) - provided at runtime by the embedded all package -->
+        <dependency>
+            <groupId>io.github.rohithv16</groupId>
+            <artifactId>aem-job-manager.core</artifactId>
+            <version>1.1.1</version>
+            <scope>provided</scope>
+        </dependency>
         <dependency>
             <groupId>com.adobe.cq</groupId>
             <artifactId>core.wcm.components.core</artifactId>
